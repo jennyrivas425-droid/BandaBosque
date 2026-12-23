@@ -1,0 +1,6 @@
+{
+  "name": "Banda del Bosque",
+  "description": "Juego musical infantil para niños de 4 años en adelante con instrumentos interactivos, melodías guiadas, banda de animales y tienda con control parental.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
